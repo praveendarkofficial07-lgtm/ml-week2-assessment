@@ -1,0 +1,63 @@
+{
+  "rows_raw": 1460,
+  "rows_used": 1458,
+  "n_features": 79,
+  "train_rows": 1166,
+  "test_rows": 292,
+  "assignment1_area_only": {
+    "mse": 2808244730.245438,
+    "rmse": 52992.87433462576,
+    "mae": 37694.28175792021,
+    "r2": 0.49160330551638065,
+    "intercept": 1562.012190983165,
+    "price_per_sqft": 118.61219879940964
+  },
+  "mini_project_full_linear": {
+    "mse": 704230866.5180209,
+    "rmse": 26537.34852086811,
+    "mae": 18102.603653627106,
+    "r2": 0.8725080329235388,
+    "train_r2": 0.9391293743467827
+  },
+  "linear_log_target": {
+    "mse": 466058282.69910556,
+    "rmse": 21588.383049665983,
+    "mae": 14827.08769287773,
+    "r2": 0.9156261248141899,
+    "train_r2": 0.9587932012359602
+  },
+  "random_forest": {
+    "mse": 588964918.5024922,
+    "rmse": 24268.59943429971,
+    "mae": 16933.273869863013,
+    "r2": 0.8933754546003149,
+    "train_r2": 0.9832744195569126
+  },
+  "compact_6_features": {
+    "mse": 1013048798.4751712,
+    "rmse": 31828.427521245394,
+    "mae": 24361.230760136314,
+    "r2": 0.8166005067334833,
+    "coefficients": {
+      "OverallQual": 17742.11,
+      "GrLivArea": 69.98,
+      "GarageCars": 10366.13,
+      "TotalBsmtSF": 44.99,
+      "YearBuilt": 395.56,
+      "FullBath": -10311.63
+    },
+    "intercept": -861710.64
+  },
+  "top_features_random_forest": {
+    "OverallQual": 0.5591,
+    "GrLivArea": 0.1205,
+    "TotalBsmtSF": 0.0595,
+    "1stFlrSF": 0.0267,
+    "BsmtFinSF1": 0.0254,
+    "2ndFlrSF": 0.0214,
+    "GarageArea": 0.0172,
+    "TotRmsAbvGrd": 0.013,
+    "LotArea": 0.0124,
+    "FullBath": 0.0121
+  }
+}

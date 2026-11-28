@@ -1,0 +1,50 @@
+===== HOUSE PRICES (FIRST 15 COLUMNS) SUMMARY =====
+Shape: 1460 rows x 15 columns
+
+--- First 5 rows ---
+   Id  MSSubClass MSZoning  LotFrontage  LotArea Street Alley LotShape LandContour Utilities LotConfig LandSlope Neighborhood Condition1 Condition2
+0   1          60       RL         65.0     8450   Pave   NaN      Reg         Lvl    AllPub    Inside       Gtl      CollgCr       Norm       Norm
+1   2          20       RL         80.0     9600   Pave   NaN      Reg         Lvl    AllPub       FR2       Gtl      Veenker      Feedr       Norm
+2   3          60       RL         68.0    11250   Pave   NaN      IR1         Lvl    AllPub    Inside       Gtl      CollgCr       Norm       Norm
+3   4          70       RL         60.0     9550   Pave   NaN      IR1         Lvl    AllPub    Corner       Gtl      Crawfor       Norm       Norm
+4   5          60       RL         84.0    14260   Pave   NaN      IR1         Lvl    AllPub       FR2       Gtl      NoRidge       Norm       Norm
+
+--- .info() ---
+<class 'pandas.DataFrame'>
+RangeIndex: 1460 entries, 0 to 1459
+Data columns (total 15 columns):
+ #   Column        Non-Null Count  Dtype  
+---  ------        --------------  -----  
+ 0   Id            1460 non-null   int64  
+ 1   MSSubClass    1460 non-null   int64  
+ 2   MSZoning      1460 non-null   str    
+ 3   LotFrontage   1201 non-null   float64
+ 4   LotArea       1460 non-null   int64  
+ 5   Street        1460 non-null   str    
+ 6   Alley         91 non-null     str    
+ 7   LotShape      1460 non-null   str    
+ 8   LandContour   1460 non-null   str    
+ 9   Utilities     1460 non-null   str    
+ 10  LotConfig     1460 non-null   str    
+ 11  LandSlope     1460 non-null   str    
+ 12  Neighborhood  1460 non-null   str    
+ 13  Condition1    1460 non-null   str    
+ 14  Condition2    1460 non-null   str    
+dtypes: float64(1), int64(3), str(11)
+memory usage: 171.2 KB
+
+--- .describe() ---
+                Id   MSSubClass  LotFrontage        LotArea
+count  1460.000000  1460.000000  1201.000000    1460.000000
+mean    730.500000    56.897260    70.049958   10516.828082
+std     421.610009    42.300571    24.284752    9981.264932
+min       1.000000    20.000000    21.000000    1300.000000
+25%     365.750000    20.000000    59.000000    7553.500000
+50%     730.500000    50.000000    69.000000    9478.500000
+75%    1095.250000    70.000000    80.000000   11601.500000
+max    1460.000000   190.000000   313.000000  215245.000000
+
+--- Missing values ---
+             missing  percent
+Alley           1369    93.77
+LotFrontage      259    17.74

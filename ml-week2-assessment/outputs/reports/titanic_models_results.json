@@ -1,0 +1,100 @@
+{
+  "rows": 891,
+  "features": [
+    "Pclass",
+    "Age",
+    "SibSp",
+    "Parch",
+    "Fare",
+    "HasCabin",
+    "Sex_encoded",
+    "Embarked_C",
+    "Embarked_Q",
+    "Embarked_S",
+    "FamilySize",
+    "IsAlone"
+  ],
+  "train_rows": 712,
+  "test_rows": 179,
+  "baseline_always_died_accuracy": 0.6145251396648045,
+  "logistic_regression": {
+    "accuracy": 0.8044692737430168,
+    "precision": 0.7575757575757576,
+    "recall": 0.7246376811594203,
+    "f1": 0.7407407407407407,
+    "confusion_matrix": [
+      [
+        94,
+        16
+      ],
+      [
+        19,
+        50
+      ]
+    ],
+    "tn": 94,
+    "fp": 16,
+    "fn": 19,
+    "tp": 50,
+    "train_accuracy": 0.8061797752808989,
+    "coefficients": {
+      "Sex_encoded": -1.237,
+      "Pclass": -0.658,
+      "Age": -0.494,
+      "IsAlone": -0.291,
+      "SibSp": -0.272,
+      "FamilySize": -0.22,
+      "Embarked_S": -0.1,
+      "Parch": -0.072,
+      "Embarked_C": 0.031,
+      "Fare": 0.049,
+      "Embarked_Q": 0.121,
+      "HasCabin": 0.371
+    }
+  },
+  "model_comparison": {
+    "Logistic Regression": {
+      "test_accuracy": 0.8044692737430168,
+      "train_accuracy": 0.8061797752808989,
+      "cv_mean": 0.7979850605737242,
+      "cv_std": 0.021848194472715517
+    },
+    "Decision Tree (default)": {
+      "test_accuracy": 0.7262569832402235,
+      "train_accuracy": 0.9831460674157303,
+      "cv_mean": 0.7721674722239659,
+      "cv_std": 0.02525700881211475
+    },
+    "KNN (k=5)": {
+      "test_accuracy": 0.7877094972067039,
+      "train_accuracy": 0.8553370786516854,
+      "cv_mean": 0.8002008662356411,
+      "cv_std": 0.027809013514908953
+    },
+    "Random Forest": {
+      "test_accuracy": 0.7877094972067039,
+      "train_accuracy": 0.9831460674157303,
+      "cv_mean": 0.8159249262444291,
+      "cv_std": 0.02376178143448985
+    }
+  },
+  "max_depth_tuning": {
+    "best_depth_by_cv": 3,
+    "selection_rule": "shallowest depth within 1 standard error of the best 5-fold CV accuracy (training data only)",
+    "best_depth_test_accuracy": 0.8044692737430168,
+    "best_depth_train_accuracy": 0.8286516853932584,
+    "unlimited_depth_test_accuracy": 0.7262569832402235,
+    "unlimited_depth_train_accuracy": 0.9831460674157303,
+    "unlimited_tree_actual_depth": 16,
+    "depth_1_test_accuracy": 0.776536312849162,
+    "improvement_over_unlimited": 0.07821229050279332
+  },
+  "random_forest_importance": {
+    "Sex_encoded": 0.2475,
+    "Fare": 0.2447,
+    "Age": 0.2294,
+    "Pclass": 0.0726,
+    "HasCabin": 0.0569,
+    "FamilySize": 0.0447
+  }
+}
